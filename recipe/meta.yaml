@@ -3,7 +3,7 @@
 
 package:
   name: r-purrrlyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e0c57b0c289fa9257fe7c3d82f788953a6aa5471dded1fe211f9aeeaa8adee16
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
